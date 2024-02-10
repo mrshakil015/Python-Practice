@@ -10,3 +10,4 @@
 *.mkv
 # Add more video formats if needed
 env/
+node_modules
